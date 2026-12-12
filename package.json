@@ -1,0 +1,15 @@
+{
+  "name": "batch22",
+  "version": "1.0.0",
+  "description": "This is our first selenium practise project and it is developed by JS",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.51.0"
+  }
+}
